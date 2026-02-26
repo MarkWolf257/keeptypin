@@ -1,0 +1,41 @@
+#test-content {
+  position: relative;
+  width: fit-content;
+  height: 11.25rem;
+  overflow: hidden;
+  margin: 0 auto;
+  font-size: 2.5rem;
+  color: var(--secondary-text);
+}
+
+#test-content .correct {
+  color: var(--primary-text);
+}
+
+#test-content .incorrect, #test-content .extra {
+  color: var(--error-text);
+}
+
+#test-content .missed {
+  text-decoration: underline var(--error-text);
+}
+
+#test-content .caret-anchor {
+  vertical-align: center;
+}
+
+#test-content:focus {
+  outline: none;
+}
+
+#test-content:focus .fake-caret {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+  width: 4px;
+  height: 1em;
+  background-color: var(--primary-text);
+  transition: transform 0.15s;
+  margin: 0 -2px;
+}

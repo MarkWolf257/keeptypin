@@ -1,0 +1,1 @@
+These JSON files have been derived from the wikiquote-en-simplified Kaggle dataset by randomly dividing the data into chunks of 1000 per file. These can be recreated using the script provided in the repository.
